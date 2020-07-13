@@ -25,7 +25,7 @@
 > ID (or name) - ID or name of the team.
 > Type - type of `ID`  field. Takes `"ID" or "NAME".`
 
-**Example request**: `https://icyftl.ru/ctftime/teams/get/team/kks/name`
-**Example request**: `https://icyftl.ru/ctftime/teams/get/team/121175/id`
+**Example request**: `https://icyftl.ru/ctftime/teams/get/team/kks/name`  
+**Example request**: `https://icyftl.ru/ctftime/teams/get/team/121175/id`  
 
 THIS LIST WILL BE UPDATED
